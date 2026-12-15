@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kaherkaran1212.github.io/karan-kaher.github.io/sitemap.xml

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Karan Kaher | Data Engineer &amp; GenAI Agent Builder</title>
-<meta name="description" content="Data engineer with 5+ years building governed pipelines and lakehouses, the LLM agents that run on that data, and the DevOps that ships both. Open to remote, hybrid and relocation.">
+<meta name="description" content="Data engineer with 6+ years building governed pipelines and lakehouses, the LLM agents that run on that data, and the DevOps that ships both. Open to remote, hybrid and relocation.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://kaherkaran1212.github.io/karan-kaher.github.io/">
 <meta name="author" content="Karan Kaher">
@@ -34,7 +34,7 @@
   "url": "https://kaherkaran1212.github.io/karan-kaher.github.io/",
   "image": "https://kaherkaran1212.github.io/karan-kaher.github.io/assets/og-image.png",
   "jobTitle": "Software Engineer, Data & Analytics",
-  "description": "Data engineer with 5+ years building governed pipelines and lakehouses, the LLM agents that run on that data, and the DevOps that ships both.",
+  "description": "Data engineer with 6+ years building governed pipelines and lakehouses, the LLM agents that run on that data, and the DevOps that ships both.",
   "worksFor": { "@type": "Organization", "name": "Damco Solutions Private Limited" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Manav Rachna University" },
   "email": "mailto:kaherkaran1212@gmail.com",
@@ -929,6 +929,10 @@
     .sqlrow span::before{content:attr(data-label); font-family:'IBM Plex Mono', monospace; font-weight:400; font-size:12px; color:var(--text-faint);}
   }
   @media (prefers-reduced-motion: reduce){ .sqlres.reveal{animation:none;} }
+  /* proof chips: even grid, aligned with the query box */
+  .stat-row{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; max-width:640px;}
+  .stat-chip{min-width:0;}
+  @media (max-width:520px){ .stat-row{grid-template-columns:1fr;} }
 </style>
 </head>
 <body>
@@ -962,18 +966,23 @@
         <div class="sqlstatus mono" id="sqlStatus" role="status" aria-live="polite"></div>
         <div class="sqlres" id="sqlRes">
           <div class="sqlrow head mono"><span>name</span><span>role</span><span>years_exp</span></div>
-          <div class="sqlrow"><span data-label="name">Karan Kaher</span><span data-label="role">Data Engineer, GenAI agents</span><span data-label="years_exp">5+</span></div>
+          <div class="sqlrow"><span data-label="name">Karan Kaher</span><span data-label="role">Data Engineer, GenAI agents</span><span data-label="years_exp">6+</span></div>
         </div>
       </div>
 
       <h1>Karan Kaher</h1>
       <div class="role-line">Data Engineer&nbsp; · &nbsp;GenAI &amp; Agent Builder&nbsp; · &nbsp;DevOps</div>
       <p class="pitch">I build governed data platforms, the LLM agents that run on that data, and the DevOps pipelines that ship both. I work directly with clients, from the first requirement to production.</p>
-      <p class="pitch" style="font-size:15px; margin-top:-14px;"><strong style="color:var(--text);font-weight:600;">60% faster</strong> across 92 reports &nbsp;·&nbsp; fraud-detection lag from a 24-hour batch to <strong style="color:var(--text);font-weight:600;">near real time</strong> &nbsp;·&nbsp; weekly manual to <strong style="color:var(--text);font-weight:600;">daily automated</strong> loads &nbsp;·&nbsp; <strong style="color:var(--text);font-weight:600;">3 live LLM platforms</strong></p>
+      <div class="stat-row">
+        <div class="stat-chip"><span class="num">60%</span><span class="lbl">faster across 92 reports</span></div>
+        <div class="stat-chip"><span class="num">Near real time</span><span class="lbl">fraud detection, was a 24h batch</span></div>
+        <div class="stat-chip"><span class="num">Daily loads</span><span class="lbl">automated, was weekly manual</span></div>
+        <div class="stat-chip"><span class="num">3 live</span><span class="lbl">LLM platforms</span></div>
+      </div>
 
       <div class="yoe">
-        <span class="yoe-num">5+</span>
-        <span class="yoe-meta"><span class="yoe-lbl mono">YEARS EXPERIENCE</span><span class="runs" aria-hidden="true"><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run live"></span></span></span>
+        <span class="yoe-num">6+</span>
+        <span class="yoe-meta"><span class="yoe-lbl mono">YEARS EXPERIENCE</span><span class="runs" aria-hidden="true"><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run"></span><span class="run live"></span></span></span>
       </div>
 
       <div class="hero-stack">
@@ -994,7 +1003,7 @@
       <h2>About</h2>
       <p class="section-sub">Who I am, and the one story my work tells: governed data, the agents that run on it, and the pipelines that ship both.</p>
       <p class="about-text">
-        I'm a <strong>data engineer with 5+ years</strong> building <strong>governed pipelines and lakehouses</strong>
+        I'm a <strong>data engineer with 6+ years</strong> building <strong>governed pipelines and lakehouses</strong>
         (Databricks, PySpark, Azure Data Factory, Airflow, Kafka, dbt, Snowflake, Redshift) for <strong>Insurance, Finance and Retail/FMCG</strong> clients.
         I consult directly with those clients to understand the problems they face and the changes they want, then carry the requirements through the data, reporting and AI work.
         I cut report runtimes by up to <strong>60% across 92 reports</strong>, fixed a recurring AML data mismatch by correcting join grain,
@@ -1292,7 +1301,7 @@
             <span class="node-task mono">ingest_profile</span>
             <span class="node-label">About</span>
           </span>
-          <span class="node-status mono">5+ yrs</span>
+          <span class="node-status mono">6+ yrs</span>
         </button>
         <button class="rail-node" data-target="transform">
           <span class="node-dot-wrap"><span class="node-dot"></span></span>
